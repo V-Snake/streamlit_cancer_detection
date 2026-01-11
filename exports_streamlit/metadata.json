@@ -1,0 +1,13 @@
+{
+  "classes": [
+    "benign",
+    "malignant",
+    "normal"
+  ],
+  "img_size_seg": 256,
+  "img_size_cls": 256,
+  "thr_pred_mask": 0.4,
+  "busi_note": "For research/educational use only.",
+  "preprocess_cls": "grayscale->repeat 3ch -> *255 -> efficientnet.preprocess_input",
+  "input_seg": "grayscale float32 [0,1], shape (H,W,1)"
+}

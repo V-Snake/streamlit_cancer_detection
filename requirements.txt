@@ -1,0 +1,5 @@
+streamlit==1.25.0
+tensorflow
+pillow
+numpy
+streamlit-drawable-canvas==0.9.3
